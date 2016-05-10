@@ -5,7 +5,7 @@ Inside `<head> ... </head>` tags:
     <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
     <script src="//maps.google.com/maps/api/js"></script>
     <script src="http://YOURWEBSITEORIP/geotext-1.0.min.js"></script>
-    <script src="http://YOURWEBSITEORIP/000/geotext-1.0.js"></script>
+    <script src="http://YOURWEBSITEORIP/geotext-1.0.js"></script>
 
 Between `<body> ... </body>` tags:
 
